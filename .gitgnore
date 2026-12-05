@@ -1,0 +1,6 @@
+chroot/
+cache/
+binary/
+.build/
+*.iso
+local/

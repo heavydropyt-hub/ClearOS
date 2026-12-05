@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+cd /tmp
+git clone --depth=1 https://github.com/vinceliuice/WhiteSur-gtktheme.git
+git clone --depth=1 https://github.com/vinceliuice/WhiteSur-icon-theme.git
+git clone --depth=1 https://github.com/vonceliuice/WhiteSur-cursors.git
+(cd WhiteSur-gtk-theme && ./install.sh -0 solid)
+(cd WhiteSur-icon-theme && ./install.sh)
+(cd WhiteSur-cursors && ./install.sh)
+rm -rf /tmp/WhiteSur-*

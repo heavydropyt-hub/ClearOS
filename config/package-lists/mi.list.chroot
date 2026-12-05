@@ -1,0 +1,15 @@
+xorg
+lightdm
+xfce4
+xfce4-goodies
+plank
+picom
+rofi
+font-inter
+git
+sassc
+libglib2.0-dev-bin
+zram-tools
+earyoom
+network-manager-gnome
+firefox-esr
