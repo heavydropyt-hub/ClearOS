@@ -13,3 +13,5 @@ zram-tools
 earyoom
 network-manager-gnome
 firefox-esr
+ca-certificates
+libxml2-utils
